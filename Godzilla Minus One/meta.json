@@ -1,0 +1,116 @@
+{
+  "title": "Godzilla Minus One",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Godzilla Minus One.mp4",
+  "segmentTime": 9,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:3 (mov_text)",
+      "cues": 1107,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:4 (mov_text)",
+      "cues": 1264,
+      "default": false
+    },
+    {
+      "id": "indonesia_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesia_forced.vtt",
+      "sourceFile": "internal#s:7 (mov_text)",
+      "cues": 12,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1339,
+      "default": false
+    },
+    {
+      "id": "english_2",
+      "lang": "en",
+      "label": "English #2",
+      "file": "subs/english_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 1107,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1771,
+      "default": false
+    },
+    {
+      "id": "english_forced",
+      "lang": "en",
+      "label": "English (Forced)",
+      "file": "subs/english_forced.vtt",
+      "sourceFile": "internal#s:6 (mov_text)",
+      "cues": 18,
+      "default": false
+    },
+    {
+      "id": "japanese",
+      "lang": "ja",
+      "label": "Japanese",
+      "file": "subs/japanese.vtt",
+      "sourceFile": "internal#s:5 (mov_text)",
+      "cues": 1753,
+      "default": false
+    },
+    {
+      "id": "japanese_forced",
+      "lang": "ja",
+      "label": "Japanese (Forced)",
+      "file": "subs/japanese_forced.vtt",
+      "sourceFile": "internal#s:8 (mov_text)",
+      "cues": 17,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt23289160",
+  "createdAt": "2026-12-19T23:45:18Z",
+  "imdbId": "tt23289160",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    }
+  ]
+}
